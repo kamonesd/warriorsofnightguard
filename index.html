@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b10">
+  <meta name="description" content="Enter the realm of Warriors of the Night Guards — an evolving collection of original fantasy music.">
+  <title>Warriors of the Night Guards | Official Music Realm</title>
+  <style>
+    :root{color-scheme:dark;--gold:#c9a96e;--cream:#eee4d1;--muted:#b9b1a4;--line:rgba(201,169,110,.32)}
+    *{box-sizing:border-box}
+    body{margin:0;background:#090b10;color:var(--cream);font-family:Georgia,"Times New Roman",serif}
+    .hero{min-height:78vh;display:grid;place-items:center;text-align:center;padding:72px 22px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 20%,rgba(74,78,91,.45),transparent 48%),linear-gradient(180deg,rgba(5,7,11,.28),#090b10 98%),linear-gradient(125deg,#18202b,#0b0d13 52%,#241b1a)}
+    .hero:before,.hero:after{content:"";position:absolute;inset:24px;border:1px solid var(--line);pointer-events:none}
+    .hero:after{inset:32px;border-color:rgba(201,169,110,.12)}
+    .content{max-width:900px;position:relative;z-index:1}
+    .sigil{font-size:clamp(42px,8vw,76px);color:var(--gold);text-shadow:0 0 28px rgba(201,169,110,.22);line-height:1}
+    .eyebrow{letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font:12px/1.6 Arial,sans-serif;margin:24px 0 14px}
+    h1{font-size:clamp(36px,7vw,72px);line-height:1.04;letter-spacing:.055em;text-transform:uppercase;margin:0 auto;max-width:850px}
+    .rule{width:130px;height:1px;background:var(--gold);margin:28px auto}
+    .intro{font-size:clamp(17px,2.3vw,21px);line-height:1.7;color:var(--muted);max-width:680px;margin:0 auto 30px}
+    .button{display:inline-block;padding:15px 25px;border:1px solid var(--gold);color:#120f0a;background:linear-gradient(135deg,#d8bd87,#a98249);text-decoration:none;text-transform:uppercase;letter-spacing:.12em;font:bold 12px Arial,sans-serif}
+    .button:hover{filter:brightness(1.12)}
+    main{max-width:1000px;margin:-24px auto 0;padding:0 22px 70px;position:relative}
+    .panel{background:linear-gradient(145deg,#171a21,#0e1117);border:1px solid var(--line);padding:clamp(22px,5vw,42px);box-shadow:0 20px 70px #0008}
+    h2{text-align:center;text-transform:uppercase;letter-spacing:.13em;font-size:clamp(22px,3vw,30px);margin:0;color:var(--gold)}
+    .sub{text-align:center;color:var(--muted);font:12px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;margin:12px 0 28px}
+    .player-wrap{background:#080a0f;border:1px solid rgba(255,255,255,.1);min-height:360px;overflow:hidden}
+    iframe{display:block;width:100%;height:480px;border:0;background:#0b0d12}
+    .fallback{text-align:center;color:var(--muted);font:14px/1.7 Arial,sans-serif;margin:20px auto 0;max-width:650px}
+    .fallback a{color:var(--gold)}
+    footer{text-align:center;color:#80796f;font:11px/1.8 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:26px 18px 42px}
+    @media(max-width:600px){.hero{min-height:70vh;padding:60px 18px}.hero:before{inset:12px}.hero:after{inset:20px}iframe{height:520px}.player-wrap{min-height:300px}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="content">
+      <div class="sigil" aria-hidden="true">⚔</div>
+      <p class="eyebrow">An evolving collection of original music</p>
+      <h1>Warriors of the Night Guards</h1>
+      <div class="rule"></div>
+      <p class="intro">Enter the realm. Hear the legends. From the shadows of the kingdom rises a growing collection of songs, stories, and battles.</p>
+      <a class="button" href="https://suno.com/album/fcb189d3-43f1-479b-8dd6-6c7f82441ec3" target="_blank" rel="noopener noreferrer">Listen to the collection</a>
+    </div>
+  </header>
+  <main>
+    <section class="panel" aria-labelledby="music-title">
+      <h2 id="music-title">The Music Collection</h2>
+      <p class="sub">The official Suno album</p>
+      <div class="player-wrap">
+        <iframe src="https://suno.com/album/fcb189d3-43f1-479b-8dd6-6c7f82441ec3" title="Warriors of the Night Guards album on Suno" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; clipboard-write; encrypted-media"></iframe>
+      </div>
+      <p class="fallback">If the player does not appear in your browser, <a href="https://suno.com/album/fcb189d3-43f1-479b-8dd6-6c7f82441ec3" target="_blank" rel="noopener noreferrer">open the Warriors of the Night Guards album directly on Suno</a>.</p>
+    </section>
+  </main>
+  <footer>Warriors of the Night Guards · Independent fantasy music collection</footer>
+</body>
+</html>
