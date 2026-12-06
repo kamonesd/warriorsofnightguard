@@ -73,13 +73,13 @@ url("Warriors-of-the-Night-Guards-Background.png") center center/contain no-repe
   backdrop-filter:none;
 }
 .site-heading{
-  position:relative;
+  position:absolute;
+  top:clamp(170px,25vh,250px);
+  left:18px;
+  right:18px;
   z-index:2;
-  width:100%;
-  padding:18px 16px 14px;
   text-align:center;
-  background:#090b10;
-  border-bottom:1px solid var(--line);
+  pointer-events:none;
 }
 h1{
   font-size:clamp(26px,5vw,54px);
@@ -255,7 +255,7 @@ footer{
   padding:26px 18px 42px;
 }
 @media(max-width:600px){
-  .site-heading{padding-top:calc(18px + 6em)}
+  .site-heading{top:clamp(150px,23vh,205px);left:12px;right:12px}
   .hero{min-height:78vh;padding:60px 18px;place-items:start center}
   .content{margin-top:calc(clamp(7.5rem,16vh,9rem) + 17rem)}
   .intro,.eyebrow{
@@ -272,10 +272,10 @@ footer{
 </head>
 
 <body>
-<div class="site-heading">
-  <h1>Warriors of the Night Guards</h1>
-</div>
 <header class="hero">
+  <div class="site-heading">
+    <h1>Warriors of the Night Guards</h1>
+  </div>
   <div class="content">
     <p class="intro">
       Enter the realm. Hear the legends. From the shadows of the kingdom rises a growing collection of songs, stories, and battles.
