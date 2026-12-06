@@ -596,9 +596,6 @@ tracks.forEach(([name,id],index)=>{
 
   button.addEventListener("click",()=>{
     selectTrack(index);
-    if(window.matchMedia("(max-width: 600px)").matches){
-      document.getElementById("suno-player").scrollIntoView({behavior:"smooth",block:"start"});
-    }
   });
 
   list.appendChild(button);
@@ -650,9 +647,6 @@ personalTracks.forEach(([name, id], index) => {
   button.append(number, label);
   button.addEventListener("click", () => {
     selectPersonalTrack(index);
-    if (window.matchMedia("(max-width: 600px)").matches) {
-      document.getElementById("personal-suno-player").scrollIntoView({ behavior: "smooth", block: "start" });
-    }
   });
   personalList.appendChild(button);
 });
