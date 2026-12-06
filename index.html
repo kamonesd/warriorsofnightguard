@@ -61,7 +61,9 @@ url("Warriors-of-the-Night-Guards-Background.png") center center/contain no-repe
   letter-spacing:.09em;
   text-transform:none;
   color:#fff1d5;
-  font:clamp(17px,2.3vw,21px)/1.7 Georgia,"Times New Roman",serif;
+  font-size:clamp(17px,2.3vw,21px);
+  line-height:1.7;
+  letter-spacing:normal;
   max-width:850px;
   margin:26px auto 18px;
   padding:0;
@@ -70,14 +72,23 @@ url("Warriors-of-the-Night-Guards-Background.png") center center/contain no-repe
   box-shadow:none;
   backdrop-filter:none;
 }
+.site-heading{
+  position:relative;
+  z-index:2;
+  width:100%;
+  padding:18px 16px 14px;
+  text-align:center;
+  background:#090b10;
+  border-bottom:1px solid var(--line);
+}
 h1{
-  font-size:clamp(38px,7vw,76px);
-  line-height:1.04;
+  font-size:clamp(26px,5vw,54px);
+  line-height:1.08;
   letter-spacing:.055em;
   text-transform:uppercase;
   margin:0 auto;
-  max-width:850px;
-  text-shadow:0 5px 25px #000;
+  max-width:1100px;
+  text-shadow:0 3px 16px #000;
 }
 .rule{
   width:150px;
@@ -255,11 +266,11 @@ footer{
 </head>
 
 <body>
+<div class="site-heading">
+  <h1>Warriors of the Night Guards</h1>
+</div>
 <header class="hero">
   <div class="content">
-    <h1>Warriors of the Night Guards</h1>
-    <div class="rule"></div>
-
     <p class="intro">
       Enter the realm. Hear the legends. From the shadows of the kingdom rises a growing collection of songs, stories, and battles.
     </p>
