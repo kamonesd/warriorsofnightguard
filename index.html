@@ -27,7 +27,7 @@ body{
 .hero{
   min-height:88vh;
   display:grid;
-  place-items:center;
+  place-items:start center;
   text-align:center;
   padding:90px 22px;
   position:relative;
@@ -55,7 +55,7 @@ url("Warriors-of-the-Night-Guards-Background.png") center center/contain no-repe
   max-width:900px;
   position:relative;
   z-index:1;
-  transform:translateY(9em);
+  margin-top:clamp(9rem,18vh,11rem);
 }
 .eyebrow{
   letter-spacing:.09em;
@@ -244,7 +244,8 @@ footer{
   padding:26px 18px 42px;
 }
 @media(max-width:600px){
-  .hero{min-height:78vh;padding:60px 18px}
+  .hero{min-height:78vh;padding:60px 18px;place-items:start center}
+  .content{margin-top:clamp(7.5rem,16vh,9rem)}
   .hero:before{inset:12px}
   .hero:after{inset:20px}
   .playlist{grid-template-columns:1fr;max-height:460px}
@@ -265,7 +266,7 @@ footer{
 
     <p class="eyebrow">
       An evolving collection of original music, remixes, and mashups — created with AI, music chops, samples, and an idea.
-      <br><br>
+      <br>
       All original AI creations by Kam K.ai @kamdjone
     </p>
 
