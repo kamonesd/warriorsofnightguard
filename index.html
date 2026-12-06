@@ -84,14 +84,31 @@ url("Warriors-of-the-Night-Guards-Background.png") center center/contain no-repe
   margin:0 auto 12px;
 }
 h1{
-  color:#F4FF00;
+  color:#FFF200;
   font-size:clamp(26px,5vw,54px);
   line-height:1.08;
   letter-spacing:.055em;
   text-transform:uppercase;
   margin:0 auto;
   max-width:1100px;
-  text-shadow:0 3px 16px #000;
+  text-shadow:
+    0 0 5px rgba(255,242,0,.95),
+    0 0 14px rgba(255,201,40,.8),
+    0 0 30px rgba(255,170,0,.55),
+    0 3px 16px #000;
+}
+.site-heading::before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  left:50%;
+  top:50%;
+  width:min(90vw,850px);
+  height:180px;
+  transform:translate(-50%,-50%);
+  background:radial-gradient(ellipse,rgba(255,201,40,.24) 0%,rgba(255,201,40,.12) 38%,rgba(255,201,40,0) 72%);
+  filter:blur(18px);
+  pointer-events:none;
 }
 .rule{
   width:150px;
