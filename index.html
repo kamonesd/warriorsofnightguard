@@ -191,18 +191,24 @@ h2{
   border:1px solid rgba(255,255,255,.1);
   overflow:hidden;
 }
-.player-dock{
-  position:sticky;
-  bottom:0;
-  z-index:20;
-  padding:10px 0 12px;
-  background:linear-gradient(180deg,rgba(14,17,23,.94),#0e1117 18%);
-  border-top:1px solid rgba(201,169,110,.24);
-  box-shadow:0 -12px 28px rgba(0,0,0,.38);
+.player-instructions{
+  margin:0 0 20px;
+  padding:16px 18px;
+  border:1px solid rgba(201,169,110,.24);
+  background:rgba(8,10,15,.72);
+  color:var(--muted);
+  font:14px/1.65 Arial,sans-serif;
 }
-.player-dock .player-controls{margin:12px 0 6px}
-.player-dock .now-playing{margin:12px 0 6px}
-.player-dock .track-title{margin:0 0 4px}
+.player-instructions p{margin:7px 0}
+.player-instructions .instructions-heading{
+  margin:0 0 8px;
+  color:#55B9FF;
+  font:bold 12px Arial,sans-serif;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+.player-instructions strong{color:var(--cream)}
+.player-instructions .scroll-note{color:var(--cream);font-size:13px}
 iframe{
   display:block;
   width:100%;
@@ -254,8 +260,8 @@ iframe{
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
   gap:8px;
-  max-height:420px;
-  overflow:auto;
+  max-height:none;
+  overflow:visible;
   padding:2px 6px 2px 2px;
 }
 .track{
@@ -314,7 +320,7 @@ footer{
   }
   .hero:before{inset:12px}
   .hero:after{inset:20px}
-  .playlist{grid-template-columns:1fr;max-height:460px}
+  .playlist{grid-template-columns:1fr;max-height:none;overflow:visible}
   iframe{height:240px}
 }
 </style>
@@ -343,7 +349,17 @@ footer{
   <h2 id="music-title">The Music Collection</h2>
   <p class="sub">46 tracks · Choose a song below</p>
 
-  <div class="player-dock" aria-label="Sticky Warriors music player">
+  <div class="player-instructions" id="warriors-instructions">
+    <p class="instructions-heading">How to listen</p>
+    <p>Choose a song from the numbered list below. When you select a track, it loads in the player underneath the list.</p>
+    <p>Press <strong>PLAY</strong> in the Suno player. Use <strong>Previous</strong> and <strong>Next</strong> to move between songs.</p>
+    <p><strong>Auto-Repeat:</strong> Your selected song will keep playing on repeat until you choose another song.</p>
+    <p class="scroll-note">Scroll through the song list to explore the collection. On mobile, selecting a song will take you down to the player.</p>
+  </div>
+  <nav class="playlist" id="playlist" aria-label="Song playlist">
+    <p class="fallback">The playlist is loading.</p>
+  </nav>
+
   <div class="player-wrap">
     <iframe id="suno-player"
       src="https://suno.com/embed/4e77ac4e-7105-408f-9b29-9ba95b45e407"
@@ -362,11 +378,8 @@ footer{
 
   <p class="now-playing">Now playing</p>
   <p class="track-title" id="now-playing-title">Brothers of Flame</p>
-  </div>
 
-  <nav class="playlist" id="playlist" aria-label="Song playlist">
-    <p class="fallback">The playlist is loading.</p>
-  </nav>
+
 
   <p class="fallback">
   <a id="suno-song-link"
@@ -388,7 +401,17 @@ footer{
   </h2>
   <p class="sub">26 tracks · Choose a song below</p>
 
-  <div class="player-dock" aria-label="Sticky Kam's Personal music player">
+  <div class="player-instructions" id="personal-instructions">
+    <p class="instructions-heading">How to listen</p>
+    <p>Choose a song from the numbered list below. When you select a track, it loads in the player underneath the list.</p>
+    <p>Press <strong>PLAY</strong> in the Suno player. Use <strong>Previous</strong> and <strong>Next</strong> to move between songs.</p>
+    <p><strong>Auto-Repeat:</strong> Your selected song will keep playing on repeat until you choose another song.</p>
+    <p class="scroll-note">Scroll through the song list to explore the collection. On mobile, selecting a song will take you down to the player.</p>
+  </div>
+  <nav class="playlist" id="personal-playlist" aria-label="Personal song playlist">
+    <p class="fallback">The playlist is loading.</p>
+  </nav>
+
   <div class="player-wrap">
     <iframe id="personal-suno-player"
       src="https://suno.com/embed/f89eaab6-d593-42dc-950a-7073dea2fbbc"
@@ -407,11 +430,8 @@ footer{
 
   <p class="now-playing">Now playing</p>
   <p class="track-title" id="personal-now-playing-title">I JUST WANNA SEE YOU SMILE</p>
-  </div>
 
-  <nav class="playlist" id="personal-playlist" aria-label="Personal song playlist">
-    <p class="fallback">The playlist is loading.</p>
-  </nav>
+
 
   <p class="fallback">
     <a id="personal-suno-song-link"
@@ -520,7 +540,12 @@ tracks.forEach(([name,id],index)=>{
 
   button.append(number,label);
 
-  button.addEventListener("click",()=>selectTrack(index));
+  button.addEventListener("click",()=>{
+    selectTrack(index);
+    if(window.matchMedia("(max-width: 600px)").matches){
+      document.getElementById("suno-player").scrollIntoView({behavior:"smooth",block:"start"});
+    }
+  });
 
   list.appendChild(button);
 });
@@ -569,7 +594,12 @@ personalTracks.forEach(([name, id], index) => {
   label.textContent = name;
 
   button.append(number, label);
-  button.addEventListener("click", () => selectPersonalTrack(index));
+  button.addEventListener("click", () => {
+    selectPersonalTrack(index);
+    if (window.matchMedia("(max-width: 600px)").matches) {
+      document.getElementById("personal-suno-player").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  });
   personalList.appendChild(button);
 });
 </script>
