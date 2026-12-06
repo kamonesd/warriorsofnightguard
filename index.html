@@ -256,7 +256,12 @@ footer{
 }
 @media(max-width:600px){
   .hero{min-height:78vh;padding:60px 18px;place-items:start center}
-  .content{margin-top:clamp(7.5rem,16vh,9rem)}
+  .content{margin-top:calc(clamp(7.5rem,16vh,9rem) + 17rem)}
+  .intro,.eyebrow{
+    color:#fff;
+    font-size:16px;
+    line-height:1.7;
+  }
   .hero:before{inset:12px}
   .hero:after{inset:20px}
   .playlist{grid-template-columns:1fr;max-height:460px}
