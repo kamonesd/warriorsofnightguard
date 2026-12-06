@@ -191,6 +191,18 @@ h2{
   border:1px solid rgba(255,255,255,.1);
   overflow:hidden;
 }
+.player-dock{
+  position:sticky;
+  bottom:0;
+  z-index:20;
+  padding:10px 0 12px;
+  background:linear-gradient(180deg,rgba(14,17,23,.94),#0e1117 18%);
+  border-top:1px solid rgba(201,169,110,.24);
+  box-shadow:0 -12px 28px rgba(0,0,0,.38);
+}
+.player-dock .player-controls{margin:12px 0 6px}
+.player-dock .now-playing{margin:12px 0 6px}
+.player-dock .track-title{margin:0 0 4px}
 iframe{
   display:block;
   width:100%;
@@ -331,6 +343,7 @@ footer{
   <h2 id="music-title">The Music Collection</h2>
   <p class="sub">46 tracks · Choose a song below</p>
 
+  <div class="player-dock" aria-label="Sticky Warriors music player">
   <div class="player-wrap">
     <iframe id="suno-player"
       src="https://suno.com/embed/4e77ac4e-7105-408f-9b29-9ba95b45e407"
@@ -349,6 +362,7 @@ footer{
 
   <p class="now-playing">Now playing</p>
   <p class="track-title" id="now-playing-title">Brothers of Flame</p>
+  </div>
 
   <nav class="playlist" id="playlist" aria-label="Song playlist">
     <p class="fallback">The playlist is loading.</p>
@@ -374,6 +388,7 @@ footer{
   </h2>
   <p class="sub">26 tracks · Choose a song below</p>
 
+  <div class="player-dock" aria-label="Sticky Kam's Personal music player">
   <div class="player-wrap">
     <iframe id="personal-suno-player"
       src="https://suno.com/embed/f89eaab6-d593-42dc-950a-7073dea2fbbc"
@@ -392,6 +407,7 @@ footer{
 
   <p class="now-playing">Now playing</p>
   <p class="track-title" id="personal-now-playing-title">I JUST WANNA SEE YOU SMILE</p>
+  </div>
 
   <nav class="playlist" id="personal-playlist" aria-label="Personal song playlist">
     <p class="fallback">The playlist is loading.</p>
