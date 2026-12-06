@@ -169,6 +169,23 @@ h2{
   text-transform:uppercase;
   margin:12px 0 28px;
 }
+.personal-section{margin-top:24px}
+.personal-heading{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+}
+.headphones-icon{
+  width:28px;
+  height:28px;
+  fill:none;
+  stroke:#55B9FF;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  flex:none;
+}
 .player-wrap{
   background:#080a0f;
   border:1px solid rgba(255,255,255,.1);
@@ -346,6 +363,15 @@ footer{
     </a>
   </p>
 
+</section>
+
+<section class="panel personal-section" aria-labelledby="personal-favorites-title">
+  <h2 id="personal-favorites-title" class="personal-heading">
+    <svg class="headphones-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M3 14v-2a9 9 0 0 1 18 0v2M3 14h3v6H5a2 2 0 0 1-2-2v-4Zm18 0h-3v6h1a2 2 0 0 0 2-2v-4Z" />
+    </svg>
+    <span>Personal Favorites</span>
+  </h2>
 </section>
 </main>
 
