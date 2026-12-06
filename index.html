@@ -365,18 +365,17 @@ footer{
 
 </section>
 
-<section class="panel personal-section" aria-labelledby="personal-favorites-title">
-  <h2 id="personal-favorites-title" class="personal-heading">
+<section class="panel personal-section" aria-labelledby="personal-title">
+  <h2 id="personal-title" class="personal-heading">
     <svg class="headphones-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
       <path d="M3 14v-2a9 9 0 0 1 18 0v2M3 14h3v6H5a2 2 0 0 1-2-2v-4Zm18 0h-3v6h1a2 2 0 0 0 2-2v-4Z" />
     </svg>
-    <span>Kam's Personal Collection</span>
+    <span>Kam's Personal</span>
   </h2>
-  
-<div class="personal-song">
+  <p class="sub">26 tracks · Choose a song below</p>
+
   <div class="player-wrap">
-    <iframe
-      id="personal-suno-player"
+    <iframe id="personal-suno-player"
       src="https://suno.com/embed/f89eaab6-d593-42dc-950a-7073dea2fbbc"
       title="I JUST WANNA SEE YOU SMILE on Suno"
       loading="lazy"
@@ -386,570 +385,26 @@ footer{
     </iframe>
   </div>
 
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/f89eaab6-d593-42dc-950a-7073dea2fbbc"
-      target="_blank"
-      rel="noopener noreferrer">
-      I JUST WANNA SEE YOU SMILE
-    </a>
-  </p>
-</div>
-
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/ff61d0ac-bf5e-41f4-ae2c-88e1a07e63a9"
-      title="SHINES BRIGHT LIKE THE DIAMONDS on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
+  <div class="player-controls" aria-label="Personal playlist controls">
+    <button class="player-control" id="personal-previous-track" type="button" aria-label="Previous song">‹ Previous</button>
+    <button class="player-control" id="personal-next-track" type="button" aria-label="Next song">Next ›</button>
   </div>
 
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/ff61d0ac-bf5e-41f4-ae2c-88e1a07e63a9"
-      target="_blank"
-      rel="noopener noreferrer">
-      SHINES BRIGHT LIKE THE DIAMONDS
-    </a>
-  </p>
-</div>
+  <p class="now-playing">Now playing</p>
+  <p class="track-title" id="personal-now-playing-title">I JUST WANNA SEE YOU SMILE</p>
 
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/2f1dd643-ec8a-4d1b-9fd9-f03ff1e28b03"
-      title="TO FOLLOW on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
+  <nav class="playlist" id="personal-playlist" aria-label="Personal song playlist">
+    <p class="fallback">The playlist is loading.</p>
+  </nav>
 
   <p class="fallback">
-    <a
-      href="https://suno.com/song/2f1dd643-ec8a-4d1b-9fd9-f03ff1e28b03"
-      target="_blank"
-      rel="noopener noreferrer">
-      TO FOLLOW
+    <a id="personal-suno-song-link"
+       href="https://suno.com/song/f89eaab6-d593-42dc-950a-7073dea2fbbc"
+       target="_blank"
+       rel="noopener noreferrer">
+      Listen to this song on Suno
     </a>
   </p>
-</div>
-
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/70baf54a-1330-4779-a04a-5d57a0b8f8f3"
-      title="CONFESSIONS IM SCARED TO ADMIT on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/70baf54a-1330-4779-a04a-5d57a0b8f8f3"
-      target="_blank"
-      rel="noopener noreferrer">
-      CONFESSIONS IM SCARED TO ADMIT
-    </a>
-  </p>
-</div>
-
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/ed79c72f-6657-493f-8c74-37b850773e89"
-      title="Fvcking zombies on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/ed79c72f-6657-493f-8c74-37b850773e89"
-      target="_blank"
-      rel="noopener noreferrer">
-      Fvcking zombies
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/5dd83767-23e0-4abe-b26a-5920eb8bd1d5"
-      title="Tonight You Belong To Me (Ambient Trap Bass Remix) on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/5dd83767-23e0-4abe-b26a-5920eb8bd1d5"
-      target="_blank"
-      rel="noopener noreferrer">
-      Tonight You Belong To Me (Ambient Trap Bass Remix)
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/2befceec-c41a-46da-b901-b19bca0cc5e1"
-      title="Calling your name remix on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/2befceec-c41a-46da-b901-b19bca0cc5e1"
-      target="_blank"
-      rel="noopener noreferrer">
-      Calling your name remix
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/1a25b68a-5ccb-4def-a4fa-9c566d1f71c7"
-      title="Moments in Bass remix on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/1a25b68a-5ccb-4def-a4fa-9c566d1f71c7"
-      target="_blank"
-      rel="noopener noreferrer">
-      Moments in Bass remix
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/a17ed7b1-482d-4ce7-9625-51b37dafb982"
-      title="SunRise in the East on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/a17ed7b1-482d-4ce7-9625-51b37dafb982"
-      target="_blank"
-      rel="noopener noreferrer">
-      SunRise in the East
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/8d964bc2-4b2b-4b2e-8d6c-fa3f0079b56d"
-      title="Sunrise on the West on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/8d964bc2-4b2b-4b2e-8d6c-fa3f0079b56d"
-      target="_blank"
-      rel="noopener noreferrer">
-      Sunrise on the West
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/1cd69b88-e4a0-47ce-90f9-0c5bf71beebd"
-      title="Sunset on the West on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/1cd69b88-e4a0-47ce-90f9-0c5bf71beebd"
-      target="_blank"
-      rel="noopener noreferrer">
-      Sunset on the West
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/18fd3686-7ffb-409f-a983-cbac0800afe3"
-      title="Sunset on the East on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/18fd3686-7ffb-409f-a983-cbac0800afe3"
-      target="_blank"
-      rel="noopener noreferrer">
-      Sunset on the East
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/4f5b6c2f-98bf-4abd-8256-6acc512261d0"
-      title="Leave the cuts out on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/4f5b6c2f-98bf-4abd-8256-6acc512261d0"
-      target="_blank"
-      rel="noopener noreferrer">
-      Leave the cuts out
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/32bdf9e0-fe8b-4059-bbe3-3df45f07c93c"
-      title="Night Drive on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/32bdf9e0-fe8b-4059-bbe3-3df45f07c93c"
-      target="_blank"
-      rel="noopener noreferrer">
-      Night Drive
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/24528847-e6a2-43ae-9c6d-0709be240a58"
-      title="Bamboo Shooter on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/24528847-e6a2-43ae-9c6d-0709be240a58"
-      target="_blank"
-      rel="noopener noreferrer">
-      Bamboo Shooter
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/46001df1-f8b3-444f-a8f9-ee63274decad"
-      title="fell asleep in the uber on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/46001df1-f8b3-444f-a8f9-ee63274decad"
-      target="_blank"
-      rel="noopener noreferrer">
-      fell asleep in the uber
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/ded66bbd-410f-4e69-94d8-4214b4c33de2"
-      title="coconut clock on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/ded66bbd-410f-4e69-94d8-4214b4c33de2"
-      target="_blank"
-      rel="noopener noreferrer">
-      coconut clock
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/807aff3a-8baa-4e37-960a-a137ed1ee283"
-      title="i dont want to be ok on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/807aff3a-8baa-4e37-960a-a137ed1ee283"
-      target="_blank"
-      rel="noopener noreferrer">
-      i dont want to be ok
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/0a05ca12-9d09-4b63-81ad-64c1f5d890a9"
-      title="morning fog on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/0a05ca12-9d09-4b63-81ad-64c1f5d890a9"
-      target="_blank"
-      rel="noopener noreferrer">
-      morning fog
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/c82c1160-4d25-4539-bc26-275da77b917e"
-      title="sticky rice grenade on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/c82c1160-4d25-4539-bc26-275da77b917e"
-      target="_blank"
-      rel="noopener noreferrer">
-      sticky rice grenade
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/ca91e8b9-2825-4ed6-90bc-36d9fb18468e"
-      title="demon love on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/ca91e8b9-2825-4ed6-90bc-36d9fb18468e"
-      target="_blank"
-      rel="noopener noreferrer">
-      demon love
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/ea39f0c5-f7bb-49bc-9aa8-ff7142794400"
-      title="lantern circuit on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/ea39f0c5-f7bb-49bc-9aa8-ff7142794400"
-      target="_blank"
-      rel="noopener noreferrer">
-      lantern circuit
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/709c58c8-fbbe-46d4-b5b4-00697b951d73"
-      title="bamboo ninjas on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/709c58c8-fbbe-46d4-b5b4-00697b951d73"
-      target="_blank"
-      rel="noopener noreferrer">
-      bamboo ninjas
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/27e340c8-6c83-473e-8d72-186b59786c26"
-      title="paper cut killer on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/27e340c8-6c83-473e-8d72-186b59786c26"
-      target="_blank"
-      rel="noopener noreferrer">
-      paper cut killer
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/7634e113-8100-4815-90bd-e889b0f7ae3c"
-      title="Dont gotta say it on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/7634e113-8100-4815-90bd-e889b0f7ae3c"
-      target="_blank"
-      rel="noopener noreferrer">
-      Dont gotta say it
-    </a>
-  </p>
-</div>
-
-<div class="personal-song">
-  <div class="player-wrap">
-    <iframe
-      src="https://suno.com/embed/d83d34de-c814-4393-b504-60c1f0e1446b"
-      title="Where Errbody Go on Suno"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="autoplay; encrypted-media; fullscreen"
-      allowfullscreen>
-    </iframe>
-  </div>
-
-  <p class="fallback">
-    <a
-      href="https://suno.com/song/d83d34de-c814-4393-b504-60c1f0e1446b"
-      target="_blank"
-      rel="noopener noreferrer">
-      Where Errbody Go
-    </a>
-  </p>
-</div>
-
 </section>
 </main>
 
@@ -1054,5 +509,54 @@ tracks.forEach(([name,id],index)=>{
   list.appendChild(button);
 });
 </script>
+
+<script>
+const personalTracks = [["I JUST WANNA SEE YOU SMILE","f89eaab6-d593-42dc-950a-7073dea2fbbc"],["SHINES BRIGHT LIKE THE DIAMONDS","ff61d0ac-bf5e-41f4-ae2c-88e1a07e63a9"],["TO FOLLOW","2f1dd643-ec8a-4d1b-9fd9-f03ff1e28b03"],["CONFESSIONS IM SCARED TO ADMIT","70baf54a-1330-4779-a04a-5d57a0b8f8f3"],["Fvcking zombies","ed79c72f-6657-493f-8c74-37b850773e89"],["Tonight You Belong To Me (Ambient Trap Bass Remix)","5dd83767-23e0-4abe-b26a-5920eb8bd1d5"],["Calling your name remix","2befceec-c41a-46da-b901-b19bca0cc5e1"],["Moments in Bass remix","1a25b68a-5ccb-4def-a4fa-9c566d1f71c7"],["SunRise in the East","a17ed7b1-482d-4ce7-9625-51b37dafb982"],["Sunrise on the West","8d964bc2-4b2b-4b2e-8d6c-fa3f0079b56d"],["Sunset on the West","1cd69b88-e4a0-47ce-90f9-0c5bf71beebd"],["Sunset on the East","18fd3686-7ffb-409f-a983-cbac0800afe3"],["Leave the cuts out","4f5b6c2f-98bf-4abd-8256-6acc512261d0"],["Night Drive","32bdf9e0-fe8b-4059-bbe3-3df45f07c93c"],["Bamboo Shooter","24528847-e6a2-43ae-9c6d-0709be240a58"],["fell asleep in the uber","46001df1-f8b3-444f-a8f9-ee63274decad"],["coconut clock","ded66bbd-410f-4e69-94d8-4214b4c33de2"],["i dont want to be ok","807aff3a-8baa-4e37-960a-a137ed1ee283"],["morning fog","0a05ca12-9d09-4b63-81ad-64c1f5d890a9"],["sticky rice grenade","c82c1160-4d25-4539-bc26-275da77b917e"],["demon love","ca91e8b9-2825-4ed6-90bc-36d9fb18468e"],["lantern circuit","ea39f0c5-f7bb-49bc-9aa8-ff7142794400"],["bamboo ninjas","709c58c8-fbbe-46d4-b5b4-00697b951d73"],["paper cut killer","27e340c8-6c83-473e-8d72-186b59786c26"],["Dont gotta say it","7634e113-8100-4815-90bd-e889b0f7ae3c"],["Where Errbody Go","d83d34de-c814-4393-b504-60c1f0e1446b"]];
+
+const personalPlayer = document.getElementById("personal-suno-player");
+const personalTitle = document.getElementById("personal-now-playing-title");
+const personalLink = document.getElementById("personal-suno-song-link");
+const personalList = document.getElementById("personal-playlist");
+const personalPreviousButton = document.getElementById("personal-previous-track");
+const personalNextButton = document.getElementById("personal-next-track");
+let personalCurrentIndex = 0;
+
+function selectPersonalTrack(index) {
+  personalCurrentIndex = (index + personalTracks.length) % personalTracks.length;
+  const [name, id] = personalTracks[personalCurrentIndex];
+  personalPlayer.src = "https://suno.com/embed/" + id;
+  personalPlayer.title = name + " on Suno";
+  personalTitle.textContent = name;
+  personalLink.href = "https://suno.com/song/" + id;
+  personalLink.textContent = "Open " + name + " directly on Suno";
+
+  personalList.querySelectorAll(".track").forEach((item, itemIndex) => {
+    item.setAttribute("aria-current", itemIndex === personalCurrentIndex ? "true" : "false");
+  });
+}
+
+personalPreviousButton.addEventListener("click", () => selectPersonalTrack(personalCurrentIndex - 1));
+personalNextButton.addEventListener("click", () => selectPersonalTrack(personalCurrentIndex + 1));
+
+personalList.innerHTML = "";
+personalTracks.forEach(([name, id], index) => {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "track";
+  button.setAttribute("aria-current", index === 0 ? "true" : "false");
+
+  const number = document.createElement("span");
+  number.className = "track-number";
+  number.textContent = String(index + 1).padStart(2, "0");
+
+  const label = document.createElement("span");
+  label.textContent = name;
+
+  button.append(number, label);
+  button.addEventListener("click", () => selectPersonalTrack(index));
+  personalList.appendChild(button);
+});
+</script>
+
 </body>
 </html>
