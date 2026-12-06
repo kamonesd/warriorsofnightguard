@@ -25,11 +25,13 @@ body{
   font-family:Georgia,"Times New Roman",serif;
 }
 .hero{
-  min-height:88vh;
-  display:grid;
-  place-items:start center;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  align-items:center;
   text-align:center;
-  padding:90px 22px;
+  padding:40px 22px 6vh;
   position:relative;
   overflow:hidden;
   isolation:isolate;
@@ -53,9 +55,10 @@ url("Warriors-of-the-Night-Guards-Background.png") center center/contain no-repe
 }
 .content{
   max-width:900px;
+  width:100%;
   position:relative;
   z-index:1;
-  margin-top:clamp(9rem,18vh,11rem);
+  margin:0;
 }
 .eyebrow{
   letter-spacing:.09em;
@@ -73,13 +76,12 @@ url("Warriors-of-the-Night-Guards-Background.png") center center/contain no-repe
   backdrop-filter:none;
 }
 .site-heading{
-  position:absolute;
-  top:clamp(170px,25vh,250px);
-  left:18px;
-  right:18px;
+  position:relative;
+  width:100%;
   z-index:2;
   text-align:center;
   pointer-events:none;
+  margin:0 auto 12px;
 }
 h1{
   font-size:clamp(26px,5vw,54px);
@@ -255,9 +257,9 @@ footer{
   padding:26px 18px 42px;
 }
 @media(max-width:600px){
-  .site-heading{top:clamp(150px,23vh,205px);left:12px;right:12px}
-  .hero{min-height:78vh;padding:60px 18px;place-items:start center}
-  .content{margin-top:calc(clamp(7.5rem,16vh,9rem) + 17rem)}
+  .site-heading{left:auto;right:auto;margin-bottom:10px}
+  .hero{min-height:100svh;padding:28px 18px 28px;justify-content:flex-end}
+  .content{margin:0}
   .intro,.eyebrow{
     color:#fff;
     font-size:16px;
