@@ -149,6 +149,34 @@ iframe{
   border:0;
   background:#0b0d12;
 }
+.player-controls{
+  display:flex;
+  justify-content:center;
+  gap:14px;
+  margin:18px 0 8px;
+}
+.player-control{
+  min-width:132px;
+  padding:12px 18px;
+  border:1px solid var(--gold);
+  background:#11151d;
+  color:var(--cream);
+  font:bold 12px Arial,sans-serif;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  cursor:pointer;
+  transition:.2s;
+}
+.player-control:hover,.player-control:focus-visible{
+  background:rgba(201,169,110,.18);
+  color:var(--gold);
+  outline:2px solid rgba(201,169,110,.35);
+  outline-offset:2px;
+}
+.player-control:disabled{
+  opacity:.45;
+  cursor:not-allowed;
+}
 .now-playing{
   font:12px Arial,sans-serif;
   letter-spacing:.12em;
@@ -260,6 +288,11 @@ footer{
     </iframe>
   </div>
 
+  <div class="player-controls" aria-label="Playlist controls">
+    <button class="player-control" id="previous-track" type="button" aria-label="Previous song">‹ Previous</button>
+    <button class="player-control" id="next-track" type="button" aria-label="Next song">Next ›</button>
+  </div>
+
   <p class="now-playing">Now playing</p>
   <p class="track-title" id="now-playing-title">Brothers of Flame</p>
 
@@ -337,6 +370,26 @@ const player=document.getElementById("suno-player");
 const title=document.getElementById("now-playing-title");
 const link=document.getElementById("suno-song-link");
 const list=document.getElementById("playlist");
+const previousButton=document.getElementById("previous-track");
+const nextButton=document.getElementById("next-track");
+let currentIndex=0;
+
+function selectTrack(index){
+  currentIndex=(index+tracks.length)%tracks.length;
+  const [name,id]=tracks[currentIndex];
+  player.src="https://suno.com/embed/"+id;
+  player.title=name+" on Suno";
+  title.textContent=name;
+  link.href="https://suno.com/song/"+id;
+  link.textContent="Open "+name+" directly on Suno";
+
+  list.querySelectorAll(".track").forEach((item,itemIndex)=>{
+    item.setAttribute("aria-current",itemIndex===currentIndex?"true":"false");
+  });
+}
+
+previousButton.addEventListener("click",()=>selectTrack(currentIndex-1));
+nextButton.addEventListener("click",()=>selectTrack(currentIndex+1));
 
 list.innerHTML="";
 
@@ -355,19 +408,7 @@ tracks.forEach(([name,id],index)=>{
 
   button.append(number,label);
 
-  button.addEventListener("click",()=>{
-    player.src="https://suno.com/embed/"+id;
-    player.title=name+" on Suno";
-    title.textContent=name;
-    link.href="https://suno.com/song/"+id;
-    link.textContent="Open "+name+" directly on Suno";
-
-    list.querySelectorAll(".track").forEach(item=>{
-      item.setAttribute("aria-current","false");
-    });
-
-    button.setAttribute("aria-current","true");
-  });
+  button.addEventListener("click",()=>selectTrack(index));
 
   list.appendChild(button);
 });
