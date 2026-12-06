@@ -273,10 +273,21 @@ iframe{
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
   gap:8px;
-  max-height:none;
-  overflow:visible;
+  max-height:calc(100vh - 220px);
+  overflow-y:auto;
+  overflow-x:hidden;
+  overscroll-behavior:contain;
+  scrollbar-gutter:stable;
   padding:2px 6px 2px 2px;
 }
+.playlist::-webkit-scrollbar{width:8px}
+.playlist::-webkit-scrollbar-track{background:#080a0f}
+.playlist::-webkit-scrollbar-thumb{
+  background:rgba(201,169,110,.42);
+  border:2px solid #080a0f;
+  border-radius:8px;
+}
+.playlist{scrollbar-width:thin;scrollbar-color:rgba(201,169,110,.55) #080a0f}
 .track{
   display:flex;
   align-items:center;
