@@ -616,7 +616,7 @@ let personalCurrentIndex = 0;
 
 function selectPersonalTrack(index) {
   personalCurrentIndex = (index + personalTracks.length) % personalTracks.length;
-  const [name, id] = personalTracks[personalCurrentIndex,["Storm over Luang Prabang","53153c05-efa0-41e4-aa6b-ca8ead97efcb"]]
+  const [name, id] = personalTracks[personalCurrentIndex];
   personalPlayer.src = "https://suno.com/embed/" + id;
   personalPlayer.title = name + " on Suno";
   personalTitle.textContent = name;
